@@ -1,3 +1,4 @@
 * text=auto eol=lf
 *.bps binary
 *.png binary
+*.gif binary

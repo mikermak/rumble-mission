@@ -2,6 +2,10 @@
 
 A small patch that adds **rumble** to *Metroid: Zero Mission* (GBA, USA), for flashcarts with a built-in motor such as the EZ-Flash Omega Definitive Edition.
 
+![Demo: a handheld shaking along with the rumble motor while Kraid explodes](screenshots/demo.gif)
+
+*Emulator footage. The shaking is simulated from the real motor signal.*
+
 ![Title screen](screenshots/1-title.png) ![Deorem](screenshots/2-deorem.png)
 ![Kraid](screenshots/3-kraid.png) ![Mother Brain](screenshots/4-mother-brain.png)
 
