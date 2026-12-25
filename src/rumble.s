@@ -75,6 +75,7 @@ geluidtabel:
     geluid  0x101,   80,   130,  165    @ Power Bomb ontploft
     @ --- vijanden en bazen ---
     geluid  0x12f,    6,    18,    0    @ grote dubbele ontploffing (o.a. Deorem, piraten)
+    geluid  0x130,    8,    16,    0    @ vijand kapotgesprongen met de Screw Attack
     geluid  0x190,    0,     0,   32    @ steentjes voor het gevecht met Deorem (elke 32 frames)
     geluid  0x19b,    0,    50,  110    @ Deorem sterft
     geluid  0x1d1,   20,    80,    0    @ Kraid zakt door de vloer

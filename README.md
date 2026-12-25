@@ -20,6 +20,7 @@ The game itself is unchanged: same rooms, same physics, same difficulty. You jus
 | Normal shots | a very short tick |
 | Missiles / Super Missiles | a tick when fired, a thump on impact (much heavier for supers) |
 | Bombs / Power Bombs | a short thump / a long blast that fades out over almost 3 seconds |
+| Screw Attack | a punch for every enemy you jump through |
 | Getting hit / dying | a short hit / a hit that fades out |
 | Speed Booster, Shinespark | a short rumble, and a bang when you crash into a wall |
 | Earthquakes and screen shake | rumbles for as long as the screen shakes |
@@ -41,8 +42,8 @@ You need your own copy of the USA version. **No ROM is included, please don't as
 
 | Patch | Use it for |
 |---|---|
-| `Metroid - Rumble Mission v1.0.bps` | **Start here.** Tested on a real EZ-Flash Omega DE |
-| `Metroid - Rumble Mission v1.0 (Drill Dozer ID).bps` | Same game, but it identifies itself as Drill Dozer. For emulators that only switch on rumble for known rumble games, such as mGBA |
+| `Metroid - Rumble Mission v1.1.bps` | **Start here.** Tested on a real EZ-Flash Omega DE |
+| `Metroid - Rumble Mission v1.1 (Drill Dozer ID).bps` | Same game, but it identifies itself as Drill Dozer. For emulators that only switch on rumble for known rumble games, such as mGBA |
 
 Base ROM: `Metroid - Zero Mission (USA).gba`
 
