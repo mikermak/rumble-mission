@@ -2,9 +2,9 @@
 
 A small patch that adds **rumble** to *Metroid: Zero Mission* (GBA, USA), for flashcarts with a built-in motor such as the EZ-Flash Omega Definitive Edition.
 
-![Demo: a handheld shaking along with the rumble motor while Kraid explodes](screenshots/demo.gif)
+![Demo: a Game Boy Advance turns around and shows the motor in the cart rumbling while Kraid explodes](screenshots/demo.gif)
 
-*Emulator footage. The shaking is simulated from the real motor signal.*
+*3D render + emulator footage. The shaking follows the real motor signal.* **[Watch the full video](https://github.com/mikermak/rumble-mission/blob/main/video/rumble-mission-demo.mp4)** (30 seconds, with sound)
 
 ![Title screen](screenshots/1-title.png) ![Deorem](screenshots/2-deorem.png)
 ![Kraid](screenshots/3-kraid.png) ![Mother Brain](screenshots/4-mother-brain.png)
@@ -71,7 +71,7 @@ python3 bouw.py "Metroid - Zero Mission (USA).gba" output
 
 ## Credits
 
-- Idea, direction and hardware testing: mikermak
+- Idea, direction and hardware testing: mikermak from [Retroid](https://retroid.nl), a small Game Boy modding shop in the Netherlands ([Instagram](https://www.instagram.com/_retroid_/))
 - Code and title letters: written with Claude, Anthropic's AI assistant
 - Thanks to the [Zero Mission decompilation](https://github.com/metroidret/mzm), [mGBA](https://mgba.io) and the open source [Omega DE kernel](https://github.com/ez-flash/omega-de-kernel)
 
