@@ -2,14 +2,16 @@
 
 A small patch that adds **rumble** to *Metroid: Zero Mission* (GBA, USA), for flashcarts with a built-in motor such as the EZ-Flash Omega Definitive Edition.
 
+## [⬇ Download the patch (v1.1)](https://github.com/mikermak/rumble-mission/releases/download/v1.1/Metroid-Rumble-Mission-v1.1.zip)
+
+Patch only, bring your own ROM. See [how to patch](#how-to-patch).
+
 [![Demo: a Game Boy Advance turns around and shows the motor in the cart rumbling while Kraid explodes](screenshots/demo.gif)](https://youtu.be/k9xbfiBYqrA)
 
 *3D render + emulator footage. The shaking follows the real motor signal.* **[Watch the full video on YouTube](https://youtu.be/k9xbfiBYqrA)** (30 seconds, with sound)
 
 ![Title screen](screenshots/1-title.png) ![Deorem](screenshots/2-deorem.png)
 ![Kraid](screenshots/3-kraid.png) ![Mother Brain](screenshots/4-mother-brain.png)
-
-**[Download the latest version](https://github.com/mikermak/rumble-mission/releases/latest)** (patch only, bring your own ROM)
 
 The game itself is unchanged: same rooms, same physics, same difficulty. You just feel it now. The title screen has been updated accordingly.
 
